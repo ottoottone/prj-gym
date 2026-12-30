@@ -6,8 +6,8 @@
   time: 60 minutes
   pace:
     - "20 min Cardio"
-    - "30 min Strength · 3 exercises"
-    - "10 min Core & wrap-up"
+    - "30 min Strength · 3 exercises × 3 sets"
+    - "10 min Core · 1 exercise × 3 sets"
   blocks:
     - name: Cardio
       minutes: 20
@@ -24,7 +24,7 @@
           attention: "Do not chase a number if you feel dizzy, unusually breathless, or unwell. Slow down and stop if symptoms do not settle."
     - name: Strength
       minutes: 30
-      detail: "3 simple exercises · 3 sets of 8–12 clean reps · ~60 sec brisk rest to keep your pace up and finish on time. Start with 2 sets while finding your light starting weight (RPE 5–6/10—stop with 3–4 good reps left)."
+      detail: "3 simple exercises · 3 sets of 8–12 clean reps · ~60 sec brisk rest. Keep the weight light while calibrating (RPE 5–6/10—stop with 3–4 good reps left)."
       exercises:
         - name: Chest press machine
           id: chest-press
@@ -55,7 +55,7 @@
           attention: "Keep your lower back and hips pressed firmly into the seat pad. Never lock out your knees hard at the top."
     - name: Core & wrap-up
       minutes: 10
-      detail: "1 simple mat exercise · 2 sets of 6–8 slow reps per side, then 3 minutes of easy breathing and packing up. Out the door right at 60 minutes."
+      detail: "1 simple mat exercise · 3 sets of 6–8 slow reps per side (~45 sec rest), then 3 minutes of easy breathing and packing up. Out the door right at 60 minutes."
       exercises:
         - name: Dead bug
           id: dead-bug
@@ -74,8 +74,8 @@
   time: 60 minutes
   pace:
     - "20 min Cardio"
-    - "30 min Strength · 3 exercises"
-    - "10 min Core & wrap-up"
+    - "30 min Strength · 3 exercises × 3 sets"
+    - "10 min Core · 1 exercise × 3 sets"
   blocks:
     - name: Cardio
       minutes: 20
@@ -92,7 +92,7 @@
           attention: "Do not force the pace. Slow down or stop for dizziness, unusual breathlessness, chest discomfort, or worsening symptoms."
     - name: Strength
       minutes: 30
-      detail: "3 simple exercises · 3 sets of 8–12 clean reps · ~60 sec brisk rest to keep your pace up and finish on time. Start with 2 sets while finding your light starting weight (RPE 5–6/10—the last rep should look like the first)."
+      detail: "3 simple exercises · 3 sets of 8–12 clean reps · ~60 sec brisk rest. Keep the weight light while calibrating (RPE 5–6/10—the last rep should look like the first)."
       exercises:
         - name: Lat pulldown machine
           id: lat-pulldown
@@ -123,7 +123,7 @@
           attention: "The movement comes from pushing the hips back—not rounding the lower back. Look at the floor a few feet ahead so your neck stays in line with your spine."
     - name: Core & wrap-up
       minutes: 10
-      detail: "1 simple mat exercise · 2 sets of 6–8 slow reps per side, then 3 minutes of easy breathing and wrap-up. Done in 60 minutes."
+      detail: "1 simple mat exercise · 3 sets of 6–8 slow reps per side (~45 sec rest), then 3 minutes of easy breathing and wrap-up. Done in 60 minutes."
       exercises:
         - name: Bird-dog
           id: bird-dog
