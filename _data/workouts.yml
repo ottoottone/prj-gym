@@ -1,150 +1,136 @@
 - id: set-a
   label: Set A
-  title: Upper body + core
+  title: Upper push & pull + legs
   tone: cobalt
-  target: "Build a stable upper-body base while keeping the neck relaxed and the effort controlled."
-  time: 45 minutes
+  target: "Posture, steady calorie burn, and full-body strength using only universal machines—done in 60 minutes."
+  time: 60 minutes
+  pace:
+    - "20 min Cardio"
+    - "30 min Strength · 3 exercises"
+    - "10 min Core & wrap-up"
   blocks:
-    - name: Arrive
-      minutes: 8
-      detail: "Elliptical, bike, or treadmill walk. Easy pace for 5 minutes, then 3 minutes slightly warmer. You should still speak in short sentences."
+    - name: Cardio
+      minutes: 20
+      detail: "Start on the elliptical (or brisk slight-incline treadmill walk / stationary bike if open). Ease in for 3–5 minutes, then settle around ~110–125 bpm at a steady, conversational pace. Stand tall without leaning heavily on the handles—this is your full warm-up."
       exercises:
-        - name: Cardio warm-up
+        - name: 20-minute cardio
           id: cardio-warmup
-          image: /assets/images/guides/cardio-warmup.svg
-          machine: Elliptical, bike, or treadmill walk
-          cue: "Build gradually toward the easy-to-moderate heart-rate reference."
-          alternative: Any machine that allows a conversational pace
-          steps: "Start easy for 5 minutes, then gently increase the pace for 3 minutes. Keep your breathing controlled and use the talk test."
+          image: /assets/images/exercises/cardio-warmup.jpg
+          machine: Elliptical, incline treadmill walk, or bike
+          spot: "Pick an open elliptical first, or any free treadmill (3–6% slight incline, hands off rails) or stationary bike."
+          cue: "Ease in for 3–5 minutes, then hold a steady ~110–125 bpm rhythm while staying tall and able to speak in short sentences."
+          alternative: Any open cardio machine at a comfortable, conversational pace
+          steps: "Spend the first 3–5 minutes at an easy pace to warm up. For the remaining 15–17 minutes, hold a steady moderate effort around ~110–125 bpm using the talk test and keeping your torso upright."
           attention: "Do not chase a number if you feel dizzy, unusually breathless, or unwell. Slow down and stop if symptoms do not settle."
-    - name: Strength circuit
-      minutes: 25
-      detail: "Complete 2 sets of 8–12 clean repetitions for each movement. Rest 60–90 seconds. Start very light and stop with 3–4 good repetitions still available (RPE 5–6/10)."
+    - name: Strength
+      minutes: 30
+      detail: "3 simple exercises · 3 sets of 8–12 clean reps · ~60 sec brisk rest to keep your pace up and finish on time. Start with 2 sets while finding your light starting weight (RPE 5–6/10—stop with 3–4 good reps left)."
       exercises:
         - name: Chest press machine
           id: chest-press
-          image: /assets/images/cc/chest-press.jpg
-          machine: Selectorized chest press
-          cue: "Feet planted, shoulder blades gently supported, wrists straight. Do not shrug or push your head forward."
-          alternative: Incline push-up on a bench
-          steps: "Adjust the seat so the handles start around mid-chest. Brace your feet, take a breath, press the handles forward without locking the elbows, then return slowly until the handles are just behind the starting line."
-          attention: "Do not let the shoulders roll forward or the head push into the pad. Use a light load and keep both arms moving evenly."
-        - name: Seated cable row
-          id: cable-row
-          image: /assets/images/cc/cable-row.jpg
-          machine: Cable row or supported row machine
-          cue: "Pull elbows toward the ribs and pause briefly; keep the neck long without forcing it."
-          alternative: Chest-supported dumbbell row
-          steps: "Sit tall with knees soft, hold the handle, reach forward without rounding, then pull the handle toward the lower ribs. Pause, then extend the arms under control."
-          attention: "Do not jerk the weight or lean backward to finish the pull. Keep the shoulders away from the ears."
-        - name: Shoulder external rotation
-          id: shoulder-rotation
-          image: /assets/images/guides/shoulder-rotation.svg
-          machine: Light cable or resistance band
-          cue: "Elbow stays near the side; use a tiny, controlled range. No neck movement."
-          alternative: Very light side-lying external rotation
-          steps: "Stand side-on to the cable or hold a band, keep the elbow bent at 90 degrees and gently pinned to the ribs, then rotate the forearm outward a small amount and return slowly."
-          attention: "This is a small movement. Do not force range, flare the elbow, shrug, or turn the neck to help."
-        - name: Leg press
+          image: /assets/images/exercises/chest-press.jpg
+          machine: Chest press machine
+          spot: "Upright seat with a backrest, two handles at chest height, and a pin-loaded weight stack behind the seat."
+          cue: "Feet planted flat, shoulder blades resting against the pad, wrists straight. Do not shrug or push your head forward."
+          alternative: Flat bench dumbbell chest press (or incline push-ups on a bench)
+          steps: "Adjust the seat so the handles line up with mid-chest. Plant your feet, keep your head relaxed against or near the pad, press forward smoothly without locking elbows, then return slowly under control."
+          attention: "Keep shoulders down away from your ears and avoid pushing your head forward. Use a light weight so both arms move evenly."
+        - name: Seated row machine
+          id: seated-row
+          image: /assets/images/exercises/seated-row.jpg
+          machine: Seated row machine
+          spot: "Seat facing a vertical chest pad, two horizontal handles in front of you, and a pin weight stack ahead."
+          cue: "Rest your chest lightly against the pad, pull elbows straight back toward your ribs, and keep your neck long."
+          alternative: Seated cable row, or one-arm dumbbell row leaning on a flat bench
+          steps: "Adjust the seat so the chest pad supports your upper chest comfortably. Grip the handles, pull your elbows back toward your ribs with a brief pause, then extend your arms slowly without rounding forward."
+          attention: "Do not jerk the weight, shrug your shoulders, or crane your neck forward. If the weight stack bangs, lighten the pin."
+        - name: Leg press machine
           id: leg-press
-          image: /assets/images/cc/leg-press.jpg
-          machine: 45-degree or horizontal leg press
-          cue: "Short comfortable range, knees track over toes, no locking out. This keeps the session balanced without making it a leg day."
-          alternative: Sit-to-stand from a bench
-          steps: "Set the seat so the knees are comfortably bent. Place feet hip-width apart, lower the platform with control, then push through the whole foot to return without locking the knees."
-          attention: "Never allow the lower back or pelvis to round off the pad. Stop before the deepest point that feels comfortable."
-    - name: Core + exit
-      minutes: 12
-      detail: "2 rounds: dead bug 6–8 per side, Pallof press 8–10 per side, then 3–4 minutes easy cardio. Keep the head supported or neutral; no crunching or neck pulling."
+          image: /assets/images/exercises/leg-press.jpg
+          machine: Leg press machine
+          spot: "Reclined seat facing a large flat footplate on rails—either horizontal (pin-loaded) or 45-degree angled."
+          cue: "Comfortable range, knees track in line with toes, push through the whole foot without locking knees."
+          alternative: Dumbbell goblet squat (1 dumbbell at chest) or sit-to-stand from a bench
+          steps: "Set the seat so your knees sit around 90 degrees comfortably. Place feet hip-width apart on the plate, grip the side handles, press smoothly until legs are nearly straight, then lower with control."
+          attention: "Keep your lower back and hips pressed firmly into the seat pad. Never lock out your knees hard at the top."
+    - name: Core & wrap-up
+      minutes: 10
+      detail: "1 simple mat exercise · 2 sets of 6–8 slow reps per side, then 3 minutes of easy breathing and packing up. Out the door right at 60 minutes."
       exercises:
         - name: Dead bug
           id: dead-bug
-          image: /assets/images/guides/dead-bug.svg
-          machine: Mat
-          cue: "Keep the ribs quiet and move slowly while the lower back stays comfortable."
-          alternative: Heel taps with arms resting by the sides
-          steps: "Lie on your back with knees and hips bent. Brace gently, lower the opposite arm and leg a short distance, return, and alternate sides."
-          attention: "Do not flatten the neck or hold your breath. Make the range smaller if the back arches or the ribs flare."
-        - name: Pallof press
-          id: pallof-press
-          image: /assets/images/guides/pallof-press.svg
-          machine: Cable machine or resistance band
-          cue: "Stand tall and resist the pull without rotating your ribs or hips."
-          alternative: Isometric band hold close to the chest
-          steps: "Stand side-on to the cable, hold the handle at the chest, press it straight out, pause, and bring it back without turning."
-          attention: "Use a light resistance. Do not twist, lean, shrug, or let the cable pull your shoulders forward."
+          image: /assets/images/exercises/dead-bug.jpg
+          machine: Mat only (no machine)
+          spot: "Grab any floor mat in the stretching area—zero waiting for equipment."
+          cue: "Keep your head resting completely flat on the mat and move opposite arm and leg slowly."
+          alternative: Heel taps lying on your back with arms resting at your sides
+          steps: "Lie flat on your back with arms pointing straight up and knees bent at 90 degrees. Gently brace your core, slowly lower one arm back and the opposite leg straight out, pause, return, and switch sides."
+          attention: "Keep your head relaxed on the mat (do not crunch up) and breathe steadily. Make the reach smaller if your lower back arches off the mat."
 - id: set-b
   label: Set B
-  title: Lower body + posture
+  title: Back, shoulders & hips
   tone: mint
-  target: "Strengthen legs, hips, upper back, and anti-rotation core so the body can tolerate regular training."
-  time: 45 minutes
+  target: "Build posture strength in your upper back and hips plus light overhead shoulder strength—done in 60 minutes."
+  time: 60 minutes
+  pace:
+    - "20 min Cardio"
+    - "30 min Strength · 3 exercises"
+    - "10 min Core & wrap-up"
   blocks:
-    - name: Arrive
-      minutes: 8
-      detail: "Choose the cardio machine not used last time. Easy pace for 5 minutes, then 3 minutes at a moderate but conversational pace."
+    - name: Cardio
+      minutes: 20
+      detail: "Start on the elliptical (or brisk slight-incline treadmill walk / bike if you want variety). Ease in for 3–5 minutes, then hold a steady ~110–125 bpm conversational pace with upright posture. This covers your full warm-up."
       exercises:
-        - name: Cardio warm-up
+        - name: 20-minute cardio
           id: cardio-warmup-b
-          image: /assets/images/guides/cardio-warmup.svg
-          machine: Elliptical, bike, or treadmill walk
-          cue: "Choose the machine not used last time and build gradually."
-          alternative: Any machine that allows a conversational pace
-          steps: "Start easy for 5 minutes, then gently increase the pace for 3 minutes. Keep breathing controlled and stay within the talk-test effort."
-          attention: "Do not force the moderate range. Slow down or stop for dizziness, unusual breathlessness, chest discomfort, or worsening symptoms."
-    - name: Strength circuit
-      minutes: 25
-      detail: "Complete 2 sets of 8–12 clean repetitions for each movement. Rest 60–90 seconds. Use a load that feels like RPE 5–6/10; the last repetition must look like the first."
+          image: /assets/images/exercises/cardio-warmup.jpg
+          machine: Elliptical, incline treadmill walk, or bike
+          spot: "Pick an open elliptical, or swap in a brisk slight-incline treadmill walk (hands off rails) or stationary bike."
+          cue: "Ease in for 3–5 minutes, then hold a steady ~110–125 bpm pace where you can still speak in short sentences."
+          alternative: Any open cardio machine at a conversational pace
+          steps: "Start easy for 3–5 minutes to get warm, then maintain a steady moderate rhythm around ~110–125 bpm for the rest of the 20 minutes while staying tall."
+          attention: "Do not force the pace. Slow down or stop for dizziness, unusual breathlessness, chest discomfort, or worsening symptoms."
+    - name: Strength
+      minutes: 30
+      detail: "3 simple exercises · 3 sets of 8–12 clean reps · ~60 sec brisk rest to keep your pace up and finish on time. Start with 2 sets while finding your light starting weight (RPE 5–6/10—the last rep should look like the first)."
       exercises:
-        - name: Seated leg curl
-          id: leg-curl
-          image: /assets/images/cc/leg-curl.JPG
-          machine: Leg-curl machine
-          cue: "Hips stay down, move smoothly, and avoid jerking the stack."
-          alternative: Stability-ball hamstring curl or heel slides
-          steps: "Align the machine pivot with the knee, place the pad just above the ankle, brace the hips, curl the pad toward the seat, pause briefly, and return slowly."
-          attention: "Keep the hips pressed down and do not snap the knees straight. Reduce the load if the stack bangs."
-        - name: Supported split squat
-          id: supported-split-squat
-          image: /assets/images/cc/split-squat.png
-          machine: Rack, rail, or bench for balance
-          cue: "Small range at first; hold support and keep the torso tall without arching the neck."
-          alternative: Sit-to-stand from a bench
-          steps: "Hold a rail, step one foot forward and one back, bend both knees a little, then press through the front foot to stand. Keep the stance narrow enough to feel stable."
-          attention: "Use the support. Do not chase depth, let the front knee collapse inward, or arch the neck while looking up."
-        - name: Lat pulldown
+        - name: Lat pulldown machine
           id: lat-pulldown
-          image: /assets/images/cc/lat-pulldown.jpg
-          machine: Pulldown machine, neutral or comfortable grip
-          cue: "Pull toward the upper chest, keep shoulders away from ears, and never pull behind the neck."
-          alternative: Band pulldown
-          steps: "Set the thigh pad snugly, take a comfortable grip, sit tall, pull the bar toward the upper chest, pause, and let the arms rise under control."
-          attention: "Pull only to the front of the chest—never behind the neck. Do not swing or lean far backward."
-        - name: Cable hip hinge
-          id: cable-hip-hinge
-          image: /assets/images/guides/cable-hip-hinge.svg
-          machine: Low cable or light dumbbell
-          cue: "Hips travel back, spine stays neutral, and the load stays close. Stop before the neck or back compensates."
-          alternative: Bodyweight hip hinge to a wall
-          steps: "Stand facing away from the low cable, hold the handle close, soften the knees, send the hips backward, then squeeze the glutes to stand tall."
-          attention: "The movement comes from the hips, not the lower back. Keep the neck in line with the spine and stop early if you lose position."
-    - name: Core + exit
-      minutes: 12
-      detail: "2 rounds: side plank from knees 15–25 seconds per side, bird-dog 6 per side, then 3–4 minutes easy cardio. Keep the gaze down and the neck neutral."
+          image: /assets/images/exercises/lat-pulldown.jpg
+          machine: Lat pulldown machine
+          spot: "Tall cable frame with a wide hanging bar overhead, flat seat, and padded thigh rollers to tuck your knees under."
+          cue: "Pull the bar smoothly down in front of your face to your upper chest; keep shoulders away from your ears."
+          alternative: Seated row machine, or one-arm dumbbell row on a flat bench
+          steps: "Adjust the thigh pad snugly over your legs. Sit tall facing the weight stack, grip the wide bar comfortably, pull it down to your upper chest while squeezing your shoulder blades down, then raise it slowly."
+          attention: "Always pull in front of your chest—never behind the neck. Do not swing backward to move a heavy stack."
+        - name: Seated dumbbell shoulder press
+          id: dumbbell-shoulder-press
+          image: /assets/images/exercises/dumbbell-shoulder-press.jpg
+          machine: Upright bench + 2 light dumbbells
+          spot: "Any adjustable gym bench with the backrest raised upright, plus a pair of light dumbbells."
+          cue: "Back supported on the pad, elbows slightly in front of your shoulders, press smoothly up without shrugging."
+          alternative: Shoulder press machine (upright seat with two overhead handles and a pin stack)
+          steps: "Set a bench upright, sit with your back and feet firmly planted, and hold two light dumbbells at shoulder height (palms facing forward or slightly inward). Press straight overhead without locking elbows, then lower slowly."
+          attention: "Start very light so your neck stays completely relaxed. Stop if you feel neck tension or find yourself arching your lower back off the pad."
+        - name: Dumbbell hip hinge (RDL)
+          id: dumbbell-rdl
+          image: /assets/images/exercises/dumbbell-rdl.jpg
+          machine: 2 dumbbells (no machine)
+          spot: "Just grab two light-to-moderate dumbbells anywhere you have floor space—never wait for a machine."
+          cue: "Soft knees, push hips straight back while sliding dumbbells close along your thighs, then stand tall."
+          alternative: Glute bridge on a mat, or seated/lying leg curl machine if open
+          steps: "Stand with feet hip-width apart holding two dumbbells in front of your thighs. Soften your knees slightly, keep your back flat, push your hips backward until you feel a light stretch in the back of your thighs, then squeeze your glutes to stand up."
+          attention: "The movement comes from pushing the hips back—not rounding the lower back. Look at the floor a few feet ahead so your neck stays in line with your spine."
+    - name: Core & wrap-up
+      minutes: 10
+      detail: "1 simple mat exercise · 2 sets of 6–8 slow reps per side, then 3 minutes of easy breathing and wrap-up. Done in 60 minutes."
       exercises:
-        - name: Side plank from knees
-          id: side-plank
-          image: /assets/images/cc/side-plank.png
-          machine: Mat
-          cue: "Keep the body in one long line from knees through the head and breathe steadily."
-          alternative: Side-lying knee lift with the top hand supported
-          steps: "Lie on your side with knees bent, prop on the forearm, lift the hips a little, hold 15–25 seconds, then lower with control."
-          attention: "Do not let the shoulder collapse or the neck bend sideways. Use a shorter hold rather than losing alignment."
         - name: Bird-dog
           id: bird-dog
-          image: /assets/images/cc/bird-dog.jpg
-          machine: Mat
-          cue: "Reach long while keeping the pelvis steady and the gaze toward the floor."
-          alternative: One arm or one leg at a time
-          steps: "Start on hands and knees, brace gently, slide one leg back and the opposite arm forward, pause, return, and switch sides."
-          attention: "Do not lift high or arch the back. Keep the neck in line with the spine and move only as far as you can control."
+          image: /assets/images/exercises/bird-dog.jpg
+          machine: Mat only (no machine)
+          spot: "Grab any floor mat in the stretching area—zero waiting for equipment."
+          cue: "Look straight down at the mat to keep your neck neutral; reach opposite arm and leg long, not high."
+          alternative: Move just one arm or one leg at a time while keeping three points grounded
+          steps: "Start on hands and knees with wrists under shoulders and knees under hips. Gently brace your core, slowly reach one arm straight forward and the opposite leg straight back, pause briefly, return, and switch sides."
+          attention: "Do not lift your leg high or arch your lower back. Keep your gaze down at the floor so your neck stays straight and relaxed."

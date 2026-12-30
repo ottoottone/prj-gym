@@ -1,5 +1,5 @@
 (() => {
-  const openers = [...document.querySelectorAll('.exercise-open')];
+  const openers = [...document.querySelectorAll('[data-modal]')];
   const dialogs = [...document.querySelectorAll('.exercise-modal')];
   if (!openers.length) return;
   const closeAll = () => dialogs.forEach((dialog) => dialog.close());

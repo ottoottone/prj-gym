@@ -4,7 +4,7 @@ Public workout-planning and tracking site for a two-session-per-week beginner gy
 
 ## TL;DR
 
-The October 2, 2026 intake established a conservative 45-minute, twice-weekly plan with alternating emphasis, cardio plus core work, and neck-aware safety constraints. Exercise loads remain **TBD until calibrated in the gym**.
+A conservative, twice-weekly **60-minute** beginner plan (20 min starting cardio + 30 min across 3 universal strength movements + 10 min mat core and wrap-up) with clear machine illustrations, spotting cues, busy-gym swaps, and neck-aware safety constraints. Exercise loads remain **TBD until calibrated in the gym**.
 
 ## Public site
 
