@@ -12,6 +12,7 @@ The GitHub Pages site will publish the exercise plans and non-sensitive training
 
 ## Project notes
 
+- [AGENTS.md](AGENTS.md) — persistent gym constraints, coaching rules, and UX standards for future updates
 - [Decisions](notes/decisions.md) — accepted project decisions and rationale
 - [Agent preferences](notes/agent-preferences.md) — behavior preferences and feedback
 - [Ideas to try](notes/ideas.md) — experiments and follow-ups

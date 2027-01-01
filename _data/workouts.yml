@@ -6,8 +6,8 @@
   time: 60 minutes
   pace:
     - "20 min Cardio"
-    - "30 min Strength · 3 exercises × 3 sets"
-    - "10 min Core · 1 exercise × 3 sets"
+    - "30 min Strength · 3 machines × 3 sets"
+    - "10 min Core · 1 mat exercise × 3 sets"
   blocks:
     - name: Cardio
       minutes: 20
@@ -21,38 +21,66 @@
           cue: "Ease in for 3–5 minutes, then hold a steady ~110–125 bpm rhythm while staying tall and able to speak in short sentences."
           alternative: Any open cardio machine at a comfortable, conversational pace
           steps: "Spend the first 3–5 minutes at an easy pace to warm up. For the remaining 15–17 minutes, hold a steady moderate effort around ~110–125 bpm using the talk test and keeping your torso upright."
+          feel: "Warm, steady breathing where you can still speak in short sentences without gasping."
           attention: "Do not chase a number if you feel dizzy, unusually breathless, or unwell. Slow down and stop if symptoms do not settle."
     - name: Strength
       minutes: 30
-      detail: "3 simple exercises · 3 sets of 8–12 clean reps · ~60 sec brisk rest. Keep the weight light while calibrating (RPE 5–6/10—stop with 3–4 good reps left)."
+      detail: "3 machine-zone exercises (zero trips to free weights) · 3 sets of 8–12 clean reps · ~60 sec brisk rest. Keep the weight light while calibrating (RPE 5–6/10—stop with 3–4 good reps left)."
       exercises:
         - name: Chest press machine
           id: chest-press
           image: /assets/images/exercises/chest-press.jpg
-          machine: Chest press machine
+          machine: Chest press machine · Machine zone
           spot: "Upright seat with a backrest, two handles at chest height, and a pin-loaded weight stack behind the seat."
           cue: "Feet planted flat, shoulder blades resting against the pad, wrists straight. Do not shrug or push your head forward."
-          alternative: Flat bench dumbbell chest press (or incline push-ups on a bench)
+          alternative: Seated pec-deck / fly machine (same zone), or flat bench dumbbell press
           steps: "Adjust the seat so the handles line up with mid-chest. Plant your feet, keep your head relaxed against or near the pad, press forward smoothly without locking elbows, then return slowly under control."
+          feel: "Front of your chest and backs of your upper arms (triceps)—not the front of your neck."
           attention: "Keep shoulders down away from your ears and avoid pushing your head forward. Use a light weight so both arms move evenly."
+          sequence_mode: pingpong
+          sequence:
+            - image: /assets/images/exercises/chest-press-1.jpg
+              label: "1 · Start"
+              cue: "Handles at mid-chest, elbows bent ~90°, shoulder blades flat on the backrest."
+            - image: /assets/images/exercises/chest-press.jpg
+              label: "2 · Press forward"
+              cue: "Press forward smoothly until arms are nearly straight (soft elbows), then return slowly."
         - name: Seated row machine
           id: seated-row
           image: /assets/images/exercises/seated-row.jpg
-          machine: Seated row machine
+          machine: Seated row machine · Machine zone
           spot: "Seat facing a vertical chest pad, two horizontal handles in front of you, and a pin weight stack ahead."
           cue: "Rest your chest lightly against the pad, pull elbows straight back toward your ribs, and keep your neck long."
-          alternative: Seated cable row, or one-arm dumbbell row leaning on a flat bench
+          alternative: Seated cable row (same zone), or one-arm dumbbell row on a bench
           steps: "Adjust the seat so the chest pad supports your upper chest comfortably. Grip the handles, pull your elbows back toward your ribs with a brief pause, then extend your arms slowly without rounding forward."
+          feel: "Middle and upper back between your shoulder blades, plus biceps."
           attention: "Do not jerk the weight, shrug your shoulders, or crane your neck forward. If the weight stack bangs, lighten the pin."
+          sequence_mode: pingpong
+          sequence:
+            - image: /assets/images/exercises/seated-row-1.jpg
+              label: "1 · Reach forward"
+              cue: "Chest resting lightly on the pad, arms extended forward, spine tall and neck long."
+            - image: /assets/images/exercises/seated-row.jpg
+              label: "2 · Pull & squeeze"
+              cue: "Drive elbows straight back toward your ribs with a brief squeeze, then extend slowly."
         - name: Leg press machine
           id: leg-press
           image: /assets/images/exercises/leg-press.jpg
-          machine: Leg press machine
+          machine: Leg press machine · Machine zone
           spot: "Reclined seat facing a large flat footplate on rails—either horizontal (pin-loaded) or 45-degree angled."
           cue: "Comfortable range, knees track in line with toes, push through the whole foot without locking knees."
-          alternative: Dumbbell goblet squat (1 dumbbell at chest) or sit-to-stand from a bench
+          alternative: Hack squat / seated leg extension machine (same zone), or sit-to-stand from a bench
           steps: "Set the seat so your knees sit around 90 degrees comfortably. Place feet hip-width apart on the plate, grip the side handles, press smoothly until legs are nearly straight, then lower with control."
+          feel: "Front of your thighs (quads) and glutes—not knee joint pressure or lower back strain."
           attention: "Keep your lower back and hips pressed firmly into the seat pad. Never lock out your knees hard at the top."
+          sequence_mode: pingpong
+          sequence:
+            - image: /assets/images/exercises/leg-press-1.jpg
+              label: "1 · Knees ~90°"
+              cue: "Seat set so knees sit comfortably around 90°, feet flat hip-width, hips pressed into seat."
+            - image: /assets/images/exercises/leg-press.jpg
+              label: "2 · Press & extend"
+              cue: "Push through your whole foot until legs are nearly straight (soft knees), then lower under control."
     - name: Core & wrap-up
       minutes: 10
       detail: "1 simple mat exercise · 3 sets of 6–8 slow reps per side (~45 sec rest), then 3 minutes of easy breathing and packing up. Out the door right at 60 minutes."
@@ -60,12 +88,21 @@
         - name: Dead bug
           id: dead-bug
           image: /assets/images/exercises/dead-bug.jpg
-          machine: Mat only (no machine)
-          spot: "Grab any floor mat in the stretching area—zero waiting for equipment."
+          machine: Mat only · Stretching area
+          spot: "Grab any open mat space (or skip the mat if tight and do compact heel taps or standing cable Pallof press)."
           cue: "Keep your head resting completely flat on the mat and move opposite arm and leg slowly."
-          alternative: Heel taps lying on your back with arms resting at your sides
+          alternative: Heel taps on a mat (compact—arms stay at your sides), or standing cable Pallof press if floor space is tight
           steps: "Lie flat on your back with arms pointing straight up and knees bent at 90 degrees. Gently brace your core, slowly lower one arm back and the opposite leg straight out, pause, return, and switch sides."
+          feel: "Deep belly tension keeping your lower back steady against the mat—never neck strain."
           attention: "Keep your head relaxed on the mat (do not crunch up) and breathe steadily. Make the reach smaller if your lower back arches off the mat."
+          sequence_mode: pingpong
+          sequence:
+            - image: /assets/images/exercises/dead-bug-1.jpg
+              label: "1 · Tabletop"
+              cue: "Head resting flat on the mat, arms straight up, knees bent 90° above hips."
+            - image: /assets/images/exercises/dead-bug.jpg
+              label: "2 · Reach & alternate"
+              cue: "Slowly lower one arm overhead and the opposite leg out while keeping your lower back steady; return and switch sides."
 - id: set-b
   label: Set B
   title: Back, shoulders & hips
@@ -75,7 +112,7 @@
   pace:
     - "20 min Cardio"
     - "30 min Strength · 3 exercises × 3 sets"
-    - "10 min Core · 1 exercise × 3 sets"
+    - "10 min Core · 1 mat exercise × 3 sets"
   blocks:
     - name: Cardio
       minutes: 20
@@ -89,38 +126,76 @@
           cue: "Ease in for 3–5 minutes, then hold a steady ~110–125 bpm pace where you can still speak in short sentences."
           alternative: Any open cardio machine at a conversational pace
           steps: "Start easy for 3–5 minutes to get warm, then maintain a steady moderate rhythm around ~110–125 bpm for the rest of the 20 minutes while staying tall."
+          feel: "Warm, steady breathing where you can still speak in short sentences."
           attention: "Do not force the pace. Slow down or stop for dizziness, unusual breathlessness, chest discomfort, or worsening symptoms."
     - name: Strength
       minutes: 30
-      detail: "3 simple exercises · 3 sets of 8–12 clean reps · ~60 sec brisk rest. Keep the weight light while calibrating (RPE 5–6/10—the last rep should look like the first)."
+      detail: "Grouped by zone (Machine first, then Free weights—only one move between areas) · 3 sets of 8–12 clean reps · ~60 sec brisk rest. Keep loads controlled (RPE 5–6/10)."
       exercises:
         - name: Lat pulldown machine
           id: lat-pulldown
           image: /assets/images/exercises/lat-pulldown.jpg
-          machine: Lat pulldown machine
+          machine: Lat pulldown machine · Machine zone
           spot: "Tall cable frame with a wide hanging bar overhead, flat seat, and padded thigh rollers to tuck your knees under."
           cue: "Pull the bar smoothly down in front of your face to your upper chest; keep shoulders away from your ears."
-          alternative: Seated row machine, or one-arm dumbbell row on a flat bench
+          alternative: Seated row machine (same zone), or assisted pull-up machine
           steps: "Adjust the thigh pad snugly over your legs. Sit tall facing the weight stack, grip the wide bar comfortably, pull it down to your upper chest while squeezing your shoulder blades down, then raise it slowly."
+          feel: "Sides of your upper back (lats) and under your armpits—not your neck or lower back."
           attention: "Always pull in front of your chest—never behind the neck. Do not swing backward to move a heavy stack."
+          sequence_mode: pingpong
+          sequence:
+            - image: /assets/images/exercises/lat-pulldown-1.jpg
+              label: "1 · Reach tall"
+              cue: "Thighs snug under pads, arms fully extended overhead, torso tall."
+            - image: /assets/images/exercises/lat-pulldown.jpg
+              label: "2 · Pull down"
+              cue: "Pull the bar smoothly down in front of your face—lead with your elbows."
+            - image: /assets/images/exercises/lat-pulldown-3.jpg
+              label: "3 · Upper chest"
+              cue: "Pause at upper chest with shoulders down away from ears, then raise slowly."
         - name: Seated dumbbell shoulder press
           id: dumbbell-shoulder-press
           image: /assets/images/exercises/dumbbell-shoulder-press.jpg
-          machine: Upright bench + 2 light dumbbells
-          spot: "Any adjustable gym bench with the backrest raised upright, plus a pair of light dumbbells."
+          machine: Upright bench + 2 light dumbbells · Free-weight zone
+          spot: "Any adjustable gym bench with the backrest raised upright, plus a light pair of dumbbells."
           cue: "Back supported on the pad, elbows slightly in front of your shoulders, press smoothly up without shrugging."
-          alternative: Shoulder press machine (upright seat with two overhead handles and a pin stack)
-          steps: "Set a bench upright, sit with your back and feet firmly planted, and hold two light dumbbells at shoulder height (palms facing forward or slightly inward). Press straight overhead without locking elbows, then lower slowly."
-          attention: "Start very light so your neck stays completely relaxed. Stop if you feel neck tension or find yourself arching your lower back off the pad."
+          alternative: Shoulder press machine (stay in the machine zone right after Lat pulldown if light free weights under 12 kg are scarce!)
+          steps: "Set a bench upright, sit with your back and feet firmly planted, and hold two light dumbbells at ear/shoulder height (palms facing forward or slightly inward). Press straight overhead without locking elbows, then lower slowly."
+          feel: "Top and front of your shoulders and backs of your arms—with a relaxed neck."
+          attention: "Start light so your neck stays relaxed. If no light dumbbells under 12 kg are free, use the pin-loaded shoulder press machine in the machine zone instead."
+          sequence_mode: pingpong
+          sequence:
+            - image: /assets/images/exercises/dumbbell-shoulder-press-1.jpg
+              label: "1 · Ear height"
+              cue: "Back flat on upright pad, dumbbells at ear height, elbows slightly forward."
+            - image: /assets/images/exercises/dumbbell-shoulder-press-2.jpg
+              label: "2 · Press up"
+              cue: "Press smoothly upward without shrugging your shoulders or arching your back."
+            - image: /assets/images/exercises/dumbbell-shoulder-press.jpg
+              label: "3 · Reach tall"
+              cue: "Finish overhead with soft elbows, then lower slowly back to ear height."
         - name: Dumbbell hip hinge (RDL)
           id: dumbbell-rdl
           image: /assets/images/exercises/dumbbell-rdl.jpg
-          machine: 2 dumbbells (no machine)
-          spot: "Just grab two light-to-moderate dumbbells anywhere you have floor space—never wait for a machine."
-          cue: "Soft knees, push hips straight back while sliding dumbbells close along your thighs, then stand tall."
-          alternative: Glute bridge on a mat, or seated/lying leg curl machine if open
-          steps: "Stand with feet hip-width apart holding two dumbbells in front of your thighs. Soften your knees slightly, keep your back flat, push your hips backward until you feel a light stretch in the back of your thighs, then squeeze your glutes to stand up."
-          attention: "The movement comes from pushing the hips back—not rounding the lower back. Look at the floor a few feet ahead so your neck stays in line with your spine."
+          machine: 2 dumbbells · Free-weight zone
+          spot: "Stay in the free-weight zone right after shoulder press—just hold two dumbbells with a little floor space."
+          cue: "Unlock knees slightly, push hips straight BACK like closing a car door while sliding dumbbells close down your thighs, then squeeze glutes to stand tall."
+          alternative: Seated/lying leg curl machine (if staying in the machine zone), or glute bridge on a mat
+          steps: "Stand tall with feet hip-width apart and dumbbells resting against the front of your thighs. Unlock your knees slightly and freeze that slight bend—do NOT squat down. Push your hips straight backward with a flat back while the dumbbells graze your thighs down to just below your knees until you feel a clear pull in the back of your thighs. Pause 1 second, then squeeze your glutes to drive your hips forward and stand tall."
+          feel: "A clear stretch and pull along the back of your thighs (hamstrings) and glutes—NOT your lower back."
+          form_check: "Not feeling it? Try the 10-second wall test: stand ~30 cm (1 ft) in front of a wall facing away, soften your knees, and push your hips straight back until your glutes lightly tap the wall while keeping shins vertical—that is the exact hinge! Also remember: hips and hamstrings are strong, so very light dumbbells often feel like 'nothing.' Once the hinge feels right, go slightly heavier or switch to the leg curl machine."
+          attention: "Do not squat (knees should stay over ankles, not travel forward) and do not round your lower back. Stop descending as soon as your hips stop moving backward; keep your gaze on the floor a few feet ahead."
+          sequence_mode: pingpong
+          sequence:
+            - image: /assets/images/exercises/dumbbell-rdl-1.jpg
+              label: "1 · Stand tall"
+              cue: "Feet hip-width, knees barely unlocked, dumbbells resting against front of thighs."
+            - image: /assets/images/exercises/dumbbell-rdl.jpg
+              label: "2 · Hips back"
+              cue: "Push hips straight backward with a flat back; slide dumbbells close down thighs, shins vertical."
+            - image: /assets/images/exercises/dumbbell-rdl-3.jpg
+              label: "3 · Stretch & up"
+              cue: "Stop just below knees when hamstrings stretch, then squeeze glutes to drive hips forward."
     - name: Core & wrap-up
       minutes: 10
       detail: "1 simple mat exercise · 3 sets of 6–8 slow reps per side (~45 sec rest), then 3 minutes of easy breathing and wrap-up. Done in 60 minutes."
@@ -128,9 +203,18 @@
         - name: Bird-dog
           id: bird-dog
           image: /assets/images/exercises/bird-dog.jpg
-          machine: Mat only (no machine)
-          spot: "Grab any floor mat in the stretching area—zero waiting for equipment."
+          machine: Mat only · Stretching area
+          spot: "If floor space is tight, keep your reach short or move one limb at a time—or swap to a standing cable Pallof press."
           cue: "Look straight down at the mat to keep your neck neutral; reach opposite arm and leg long, not high."
-          alternative: Move just one arm or one leg at a time while keeping three points grounded
+          alternative: Compact bird-dog (extend only one leg or one arm at a time), standing wall/cable Pallof press, or seated ab machine if floor space is tight
           steps: "Start on hands and knees with wrists under shoulders and knees under hips. Gently brace your core, slowly reach one arm straight forward and the opposite leg straight back, pause briefly, return, and switch sides."
-          attention: "Do not lift your leg high or arch your lower back. Keep your gaze down at the floor so your neck stays straight and relaxed."
+          feel: "Core bracing around your midsection and glute of the extended leg—with level hips and a calm neck."
+          attention: "Do not lift your leg high or arch your lower back. Keep your gaze straight down at the mat so your neck stays straight and relaxed."
+          sequence_mode: pingpong
+          sequence:
+            - image: /assets/images/exercises/bird-dog-1.jpg
+              label: "1 · All fours"
+              cue: "Wrists under shoulders, knees under hips, flat back, gaze straight down at the mat."
+            - image: /assets/images/exercises/bird-dog.jpg
+              label: "2 · Reach & alternate"
+              cue: "Extend opposite arm and leg long (not high) with level hips; return to all fours and switch sides."
